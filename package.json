@@ -111,7 +111,7 @@
 	},
 	"devDependencies": {
 		"@biomejs/biome": "^2.5.12",
-		"@changesets/cli": "3.0.2",
+		"@changesets/cli": "3.1.0",
 		"@types/node": "26.6.3",
 		"@vitest/coverage-v8": "5.0.2",
 		"rimraf": "6.1.3",
